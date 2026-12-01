@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tejas Chincholkar – Portfolio</title>
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--text:#1d2433;--muted:#5b6578;--accent:#2f5bea;--line:#e3e7ef;--hero:linear-gradient(135deg,#2f5bea,#7a4cf0);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131c;--card:#171c28;--text:#e8ecf5;--muted:#9aa5bb;--accent:#7c9bff;--line:#262d3d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f131c;--card:#171c28;--text:#e8ecf5;--muted:#9aa5bb;--accent:#7c9bff;--line:#262d3d;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:10px 16px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:auto;color:var(--accent);padding:4px 8px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:8px;font-size:14px}
+nav a:hover{background:var(--bg);color:var(--accent)}
+header{background:var(--hero);color:#fff;text-align:center;padding:72px 20px}
+.av{width:104px;height:104px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:40px;font-weight:700;margin:0 auto 16px;border:3px solid rgba(255,255,255,.6)}
+h1{margin:0;font-size:clamp(28px,6vw,42px)}
+header p{margin:8px auto 0;max-width:560px;opacity:.92}
+.btn{display:inline-block;margin-top:20px;background:#fff;color:#2f3fbf;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+main{max-width:960px;margin:0 auto;padding:0 20px 40px}
+section{padding:44px 0 0}
+h2{font-size:24px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.card p,.card li{color:var(--muted);margin:6px 0}
+ul{padding-left:20px;margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--bg);border:1px solid var(--line);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px}
+.bar{height:8px;border-radius:6px;background:var(--line);margin:4px 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--hero)}
+.sk span{font-size:14px;display:flex;justify-content:space-between}
+a.c{color:var(--accent);text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+@media(max-width:520px){header{padding:52px 16px}}
+</style>
+</head>
+<body>
+<nav>
+<b>TC</b>
+<a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+
+<header>
+<img class="av" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAEAAQADASIAAhEBAxEB/8QAHQAAAgIDAQEBAAAAAAAAAAAAAgMBBAUGBwAICf/EAD8QAAIBAwMCAwUFBQYHAQEAAAECAAMEEQUSITFBBlFhBxMicYEUMpGhwQhCUrHRI1NicrLhFRYzQ5Ki8CSC/8QAGgEBAQADAQEAAAAAAAAAAAAAAAECAwUEBv/EACcRAQEAAgEEAgICAgMAAAAAAAABAhEDBBIhMRNBBVEUMiJhI7HB/9oADAMBAAIRAxEAPwDmU9CxPYm9HlhrBAjFWAQXMIDEJRmGFz2gABCAhhIQTMAVHELbDCQwkBYSSVjQknZAUqQtojNkn3ZgK2ie2xypn1kmnATgT2IzZPFICSsjEdtzPbPSAgrBKSwUgFICNsgpH7IJXmAgpI2x5WCVgIK4gkZjiIJWAgiCVjysErASRiDGsIG3mB7EnbCxJUQIVDGKs8BmGBAlVjFWQBHKuRAELGhPSSqCMCwACwguYwU4QWAGyFs4jNgms+IfFi2B+z2DU6lbOGbG7B8gJLdLJs3V/En2Cp7uhbGqASrVDnaD5cTG3XivUfsu6lbYU9a1OmSB9ZqVbUri8bA3Bs4O09/UwUenQUqahGR8RySSf0E1XK1nJIzNXVdSv1K1rlnQkEFhtx5HjpDo6zdWlRQL5y/TDPwT/KYenTUKzo7A4zhQevz/ANo2g9GoD9qTvgMvLfh3mLJnqHibV6NZ/e4uKWf3VBHzBEzdl4ota6f/AKsUGxkHOVYeYmke8rIVX4GpYxnYPxI84ArU7KqTWRyrjkZ4Of3geufQyzKxLI6lTenVUPTZWU8gg5Bh7Zy2jrV7pNcULW6rC2Y7lyc49Pxm0aL44t62KN84LD/vKuMf5l7fPpNkzn2wuP6bUVzA2CORlqKGUhlIyCOQRJ2ekzYq5SA1OWykWUgVikjZiWCsBlwIFdl9IBGI9lz2gFeICGEWRHssUwgLIglY3EEiAIXMNV9J4CMUQPBYarzJVYxVgQFjUWeCxqLAlUhhYSLzDCY7QoVXMLZDA9JIEDFeItSGmaZUcOq1W+FMjJz6D8Zyu9uhTpo6rjPAGO3mZsnjfWKN5qps1rH3NqpFUnO3d3AA6nt+M1C7TsCTVYgLSXkj0mrK7rKeIZpQe7uaxO7ZTUlnC5FNe5x5mPuqtCi/u6fvHI4ADdvIDGBPUbSrZ22xqKmpWwx8k8ge2f8AaLFClaOalw1V2/hJAAz29ZiF1LkrUC7BUA/fbAzLgukdAHFLYp+MZxj1yDK627Vrj4mKOThUHYeZ/wDu8ti1pW7CnTBULySuNzHzJ7SKincUnJRPuEYUs4wfr5xdYBAabqWpDs2fh+R7fKFTenTZqjPspDcvwVcb/PJbqfkBF6p7lwla3p7qZGHfcefQ88HyOIUfusWZVx9ooj46dRD8SHv85jayXFMj3FZ7mmOVfaQf6/pFU72rbVSaRJpkEbW8j+syBNvevT2bviAAbONrH+XOR+EIynhnxpcaIq0bgVLm1ZtuwHJp/L+k6fZXdG/tadzbVBUpVBlWH/3WcMriql0y1QdwOC443Dz/AN5sHhvxJe+H7v3dSslS1c5NMnKv6o3YzLHLXipZt1rE9iRbV6V3b069Fg9KooZW8wYwr6TcxIZIJSWCuYBUQisUimQiWmX0i2XiBUdYpllp0iGWAnEgiGRIMCFGYxRIURqiB4CMUTyrGIkAkTvHqkFF4jlHMo8qesYFkqIYWFCFmP1/V6GgaVWv63OwAIg6u56D/wC7TKBZpftVYnR7G2DbRXuhn5Kp5/OY26g5uurvWu6lasiNVqVC/HQMe8ZTr0Lag1xtJuCrBWI6MSOfwzFUqtDaFpq4WnyrBee/J9ZXr1qt4y0lp5/yjrNDZIvWmrOafuRlyert1PkB2A6kzKafp4r1TXVWqv1DEEqnfj+v8hydbNY2qe4RVVuQzj7x9MzYNK1Gtb6QKQO9XPIY9/n+ESoXRUW9ych2fruFQDbzyOeT9J69WtvH9qG9596mrkAD/F5/jDpWrXmaVFgj9WI5bHlntz9THtpqUKbLVyvQDOFIPr3MxuUbJhao3Sg0kZUBCdXIz9FH9Zjq1Guaj1KjEHq+7nHofWZuj77cQACv8RHAHoPODUs6dckhmfAPwgjAz5CLfGyYbumvhqe7LUjt/wAJ/rLVrXS397TpU961BgZ7eWf6yzcWVKmoRVYPyWyOfQfhEUqFCkzGvhHBC4x0B7+skyLx6TqNGpXWk6OuSoVlBwBKgxarhzuyclT2PmPWe9+6OQ+ChG09+POV2Yg7SDt9ecTNrrrns61I3ejm3ZixoHCE9dh7fQzbsZmleyiqlXSLqklQlqdbJQ/ugjjHpxN52zfj6YX2UVgFcdo4iCwxKK7ARTLLBWLZYRWYRDrLjJEukCoyY5i2EssM8RLLA8ojkWAi8x6KBAJRGqsFRGqsA1EaoxBVY5Vg28ojAoxJVeIwLBtASaN7Wqa09Hs67I523BAYdBlD/Ob8q+c1f2l29Ot4WqGohcU61Nxjtzg/kZMvTKNd9lWi0a7i4q0VO0BlLDJZj3+Q4H4zYtU9liane3D2ZoWqVskAIV2k+g4I+kr+yu4NyhC0gv8AFjt5CdatrXKZM4XUcmXyeK7/AEvFj8UmUfMV74E1fQ9V+y3trUODlXRN6OPMTO6P4L1nXq629C0NvQ/jqrt4+U+iV06k4+KmG+YzL2m6VRt3LhcZOcYm7HqsrNNf8HCXbm+j+yD/AIXbb1xVuOrE8AzWPEvgDWqlyT9mpqmcLtOB/vPojapGCImpp9tVbc1Fc9M4mu8tnmN84cbNfT5tsvZ9qYZt4VAQOp6y/Z+BKz3HuqYCHo1amu8nvx2neq+i2lTO6kDnr6wKWlW9oCaVFVz/AIZZz5XxWP8AFwnmOA6v7P7ulQqmhb1K9KmMh6iqpLHqeuT2+vymj0vCF5cXa03o1QGAYtjgAmfT3iAOLd6dIVDUqDYqqdoyf/iZi9M8N0LFQ+3dWdfjZjn6fSLz5T0n8XHL247Q9mjW9rWqvSFfcgC0wMEEr1OfX+U55qmiXmn3BpVqLrjjPafWL6ZSRWwoGes5L7TbBFu6NWjR3YBVll6bmyueq1dX0+Ew3j9Nb9kFLZqWoq27Pul47cNOolMTTvZvZMgv7woAHZaQPnjJP5kTdts7GHpxMvZBUxbKZYKGAyzIViMQGGY91iSJUJYcRLLmWWEURIKz08GKZBLTiJcQFJHLFoMRqjMBiCPQGKQSwkA0U+Ucq8QUEaq9pQargQ1XvJVcCGqwJCzD+NLMXfhTU6XxZ9yXG3rxz+kzaiKvqSNZ1VrhhRqKUZtpIGRjnEwyykn+VZ4YZZXWM2172PUKQ8PNXUZZ6zgn5Y4nSrS6o7QGqoPkcznfs40+vR0C+sadQK9K5anuHI6DJH4fnNzs9BoWzrVesf8AEWPHz8pwuXGd92+g4Mr8cja7NaFYArUU/WZq1o0iOCDicu17QRdZraX4hW1YD7qkYH4Ga3aap4s0S52WHiAXwXg0i6v+R/2mUxx17W5578x31qKn7vWL9z5TS/DHje6urYDVKa0q4xkCbXTv/ervQ5Bmm2bb5vSwLfcccQ2tk28jMx93rNO1UFjgzRPEXjzWqNdqFhag01H/AFD0Jlx1aZWyN7vLOix7ZH5TE3aU7fBLAD+c5paL4812594NVqU1JzzgKOfIdZulh4VvKVD3uo6rVuax6jG0Tb2469tPfnv0s16ybMg5HmJzL2i2IJF0GxvU0znsZu93peq29T3tCuj0B96m4xkehHea37Q6NOroy5Vgd2QfkpmPFjrkmk5rvju2F9nVEjw973HFas7DnsML+k2fbiY/wpYppfh+wsiwFUUhUdT94Fvi5/GZYr5id3H0+dylIIinEsssUyTJFZlMUyy0yxTLAqssS4MuMsQ4hNqzDMU4zLDDEUwwYFdBHL6RSdBHKIDEj0MVTWPprAcglimOIlFxLCKcShigZjQItRiOXpBUgTIeHdPqVtSvPeV2dXFLZRc5QAg8+nIMpKueJmdC+CuapbGymUYeeDlf9RnP/I4W4TKfVdP8XnJyXG/cLsdMpWd/eJQoLSWo4dlHZsYP8pgvEml3TVKdanUVED4LVgXppz97YPvHyB4m3ojG+quWZi+CCfLGJZraZ9qpbSMgzl9326+tXTmvtO0rUvD+nWN3o9zrd9aVrOtTqV7S7NMJdEjYzqq4CAZ+HAz5y54Y8GXeq+C01i9qVbW+LKaKanVUvUUIu5g4UMoL7ivXjg56zoFlodehSamtUJTPH3c4/GPGiqBhmZ8dzPX8u8daeWdPrLfdWk6ZpFdlWrWcMc7WUnJDDryOD9Ju2ljbbbScbeMSK1qqYB/d6T1ojfFjgZnly1vw9cm/ZGtIKq7FHOMzUrjR9Qu76nZUVbdUP7jBPPkufujg9AT5Tdbimr1D3HSLbTxc0wrfFjoSMkS4Sb8plvXhyr2jV9S9nWp0NPoXPuqlUUKgelYNWV6bFhVIZ3ySmFwMfESfuzJ2tfxLdeFKPib7UtxbVatRVRKZtaz01chaijcVOQM7T68mb7d6JV1KlTo3qUrulSOaaVVDbD5gNkSL3Ta981GncIRSpAKq54AHkOw9J6cuTG467Xlw4c5lu5MHod3fX1vTa4dnJHVqew/UdjKHiPSRqN1YW71TSpm5yxXqAFJ/Sbs1qtGkNqAFRxgTXtTp1muaTW9NGqJUD5cbgB347zy93bdx6Lj3eGN1qw/4NQs7XTbFUatVUVKlcFnZSM5+eB3lcrM9r1SpdG0uGwFTfkf4guB/qmG2zofjt3HLK/bm/lLJccf0TsgMsskRbDidJyVR1xFMssuOJXeVSWAMRUGI9jFvzIio4iaksuO8RUXMCugxHIIhTkyxTlD6ax6LiLpx6LAbTEesUo6R6fKAaiNVeYKLmPRIEoORL+nVxQrHfn3bqVYgdAe/04lIDEsWo3VVXOM8Zmjqcd8eU/09HS5dvNjf9szZXBe4NJ1YOgAOe47ETYbYpgDHSayalane0nrN8LJtUE9MH/eZu1rcjmcLH0+j3u1leCMCebCKSYCVVibivk4zxNsSsXe1iK+zue0u2du/usleTNa8Vazc6XRBtdPqX13WYJRRGCjPqx6CPtfF1exs7WnqtA2lxUUFkVt6qfLcJhYylZe6HuizHgiWNLqq6Eg5mm6x40utP1an9u0e8bSq+1ft6FWRWPYjOR85s1i4H9pQP9mx3L6yyaS3bPALjpIairDggGepPvQE8RVWt7voZQi7ApoRjJmtVLtKd04IO9lKoo7mZq+ufhPPJEwdo9QXlWtTUNtGM4BImvI+4rajVU06VAHcUGXbPBY9fw4lDaZauVxVZc5xEkYna6TDt4pHz/XZ9/NlSWWLdY9hFPPU8iq/AlZx1lqoIhl6wqq3eKY8R9QRBhC3UYiHEsNE1BApIOZYp46RCdY9OJBZTpLFOVUMs0zKLC9ZYpyuks04DUHMekSnEckAxCUcwR1hiQMTAr06hJJBxySeJm6NcqBiYPbuXjr2mStq6ugweZyet4+3KWTxXa6Dl7sbLfMX6+sU7Mbq9VKa+bHAmvXntK0ZTUWnch2U4G3nJjPEejPrVoKHvWp0yRuZeuJqll4GvNIujVorZV7UcFa1M7x3zx15mnjks8vVyZZS+Fu98bVdVp/Z7KjWZ6g/7YOdx6D+Zmd0i/uhYNT1SzNKqvNP3i/Ex+sjT7fVLioq0LeianXbTcIPp0zM2tlriIWq2VYYwpCsGwfx6Td2ePRjjlbutGq+KNSs71amqUXW23YSk9PAPX6fWbfpPjXSb5RtqrTqD7yMR8Jg3zag9IUqumXFRM4y6AqPnmaZrWk2QovVXR7ulXI3K1spyT5YkyxiWZ4OsU9SXbkEHvFvdCqpIIwZyjQn8RW9a3qGpcNSZsG3rAggfoeP5TpCZNMZyMjoZ5+Sdvps48rl7Bf1dwODjtMGu73lRgzDnbwesyl44ppknoJjUGFGep5M39FxzLO2zxHk6/luGEkvmhMFgYwjzgkTsOGURmLZTGtFsYFaoMSu4lqoIh8SipVErsJaq+krvBolot+RGtEvApLHpEIcx6yB6nAj6Z5ldDHJKLdM4lhDmVqZj1MG1hDiPQ8SshlhDAasYIpTzGqZA1MCe979mr5x8LDJ9DIUxlBBWuCjcgpjE8nW6+Lb29Bb8uov0LkHiPqFai7SJi61Kpp5BYk0icA919JZt7sOOfKcmeHZC2q3WhuK9Kz+0opyae0ENK7+0+tUckeFtQC9G2ICPp8Uz1qEqDsfnLXuaKdgfpN8zshNy+Gvp7QLO8plKGjVqVfPLV6ZDA+nJEdag3NT3zoQx55mZNhb1PiNND9IqpTp0+F4+UZZ2xNkG3phw4AzAqVlB56iJu79LcbWbmUVNa+qbUyqd2/pNGXlliG6rfabjZngct5fKQRPVqIt6y0x0Cn8ZBOZ1OhknHuON+QtvLqgbpBhMYDHE9rwhbrFOYbNEuZQpzK9Q5jXYxDmAmpEPHOcxDmApzEOYx2iHMgqUzLCmV14jkMCxT6R6GV6ZlhYFmm0emMSskcrYlFlTHqZUVo9GgWVjVIldDzIur630+2qXV3WSjQpDc7ucACQO1DULfS7Gte3L7KNFC7Hv8h6noPnB8GNqN/pVrr1/wDAuqmrVt6A6UaKOaajPckqST6zjfjPx1V8UXK2tsr0dOpNuVT96qw6M36Dt859F6Vpuz2aeB7inwi6ctM8d2Af+eZ5eqx7uKvX0V7eaHvbJc0ChUNkdDNV1Cyu7CoxoZIXkDPX0m42/CYPlK99bityR6fOcmZadu47c4PtIpWL+6qh6dQHBVhjEv0vaZpW3+2vEpvnkMZnL7wtY6ghWtb02Yj720ZH1mm6p7JTWqs9vWOD2ZQcTZvDXpr1n9VmKvtR0ygoandLVX/Cc9pNHx0upL7y0R6h6YEw+k+yanQrZuj7xfLGBN003w1Z6agW3t1p48hFyw14Jjnvyxlla3urXIe5DUkz0m2UbZbakAo4AhW1sE6rG1zgYE05ZbbscWqeIrXUa1pfX2luPtOmW7XvuGGVuaaEe8Q+XwEsCO6iVtG1uz17TaV/ZvmnUGCp+8jDqp9RNx8KUTceLKNuwDUq1GslRT3Tbgj85842Oq3fsz8V6npzhq1tQuqltXoE4zsYhWHk2MfOdbovHE435Cf8rtBOYtzKuka1Y67Ype2FYVaLceRU+TDsfSWm5nseEpzFMesY3SKeIhTmIcw6rRDGULcys7R7niVqh5gKdolzGMYtpBVUximJBjAYFhGxLFN5SVpYptAuK+Y1GlVTxxGmotNDUd1RF6sxwB9YFtDHoees0zVvaHpenZS2Bvqo4xTOEB9W/pNI1vxvrGsbqbXBt6Dce5oZUfU9TJbpXVNV8b6JorFK94Ktdf8As0Bvb69h9TOW+KfFt94ouN1Ymlaoc0rdT8K+p829fwmDpIVXJ78yWHExt2QVt/1Mz7S9mtu/ib2K6HRpbWuEsl91n+8pMygfXbj6z4wtx8WJ9efsy6oLn2cU7bduexva1IjyViHH+oyybllZTK43cTZ1Er0kqJna3Y9VPQg+oOQflLT0QVIEseMbD/lnxKLgDGnawxdT2pXA+8P/AOh8XzDT1PayjjInB5cLhlca+i4s5yYTOfbHGnt6iMpuq8NjHrLVamD2iWtMia9tmhfAcAYxAakM9IdO2xxkxoTkRssKSjgekCrSxzL4UBZh/EepJpun1qpxkKcfOS1lFn2cldU8Z6rcU1PutOt0tg46Go5LN+Sp+M+evb5py2PtS1wIuBcGlc/V6ak/mDPpr2KaTU0/wSdQrrivqVSpeNnqQ3Cf+qj8ZwD9pijt9pQf+9023Y/QuP0ne6bDt4ZHz/WZ93LdOYaF4i1Hw3d/adPrbCeHpnlKg8mH69ROqaN7TdE1WlTS6qnT7kjDJW+5n0fpj54nGmTDESMEzZPDyvo0Vkq0xUputRG5DKcg/URbtOA6XrepaJV3WF5Voc5KqfhPzU8GbvpHtVJVaWr2gJ/vrfj8VP6GZTJNN/qNEO3rKdhr+m6um6xvKdU90zhx81PMe555lAu8ruYTmJdoAsYsmSzRRbJgVlaGpMx9xqllZ/8AXuaaEfu5yfwExlx4ztqWRb0KlU+bHaP6ybG0KYq71iy0xc3VwlM/w9WP0HM0S88UaneAqtb3CH92kMfn1mJO5iSxJJ6knJMbVuGoe0GoMrp1sAP7ytyf/EfqZq+o6tf6q+67uqlXyUnCj5DpEbT5cSdomIRtz1g+73uF8zG1cAeUm2Q8v59JAxlAHAi2XiOYAiARjntKIo/C2Z9D/so6uRe6/o7sAKlKldovqpKN/qWfPK/KdU/Z01H7D7T9Ppl9q3lGtbH1JXI/NRMsfY+svEWgUPFWgXGmVm2Mw3UqmMmnUHKsPkfyzOW6TfV7epV03UFNO7tnNKop8xOyW7bWx2M0X2neGiMeIbRcVKQC3AX95OzfTofT5Tw9bw907p7jodBz9uXZl6v/AGxxUuMgxRcocGJ0u+F3QUg8iW3RWPOJx9u1ov3ue0ZSOT0gMmOghJhFzG10mvWFNZpus29bxLqlpo9Mkfaqy0yR2U/eP0GTNju6rMDgS37O9EFfX6+pONwtk2J/nbr/AOufxmzhw+TkmLXy8nx4XN0a3taVhpIoUFCUadMU6ajsoGAPwE+Tv2magPtHpDH3NNoLn6uf1n1xejbaBemSJ8h/tLrt9pXzsKH6z6Of1fM27rkVUfESIKiOcAxeCpmCF1FOMjqJKqGGe0bwREglHweFPSAagowdSVI6EHBEzun+NNYsAqNXF1SH7lfk4/zdZhcZEjZA36y8e6fc4W5p1LVz1P3l/Ec/lM1Qu6F7T95b16dVfNGzicn2SaVSrb1BUpVXpuP3kJBl2OrM0Uz4M0W18XapbkCpUS4Udqi8/iJl7bxnZ1iBc0qlAnuPiX+su000/mSFyYYTMIJzMVCqjMLYIwKBJKy6AbYJ8ozsYthAVUQEfFzK5FekS1Kpx/CeRLOMmeKb+F/GQKo3buwSpRIPmvSWACeTCSgEU+fnJxxGgvGOk2r2Z6j/AMK8d6DeFsClfUsn0LYP85q54Es6fXNtcU66kg02Dg+oOZYP0Kb4W47StqerabSRrW5cViw2vTUZwD5/0mG1HxJt0u1ezcG4u7dKqMBn3YZQd3z54mjabRvbXUClRatZXbc+4nJyeuZn27ZYz7Wr7RKvh3U3p0EdrBzmjVx8O09BnzHSXqYRwM9Zt6OjWeAnwbcFWGQRjoQZhdS0FfdG6sFIAG5qXp5r/T8Jyeo6KzeWHp1+n66XWPJ7/bGNSAHaIqgKCRBW4zxuzIZt3GZzbP06SlVBP3VLE8AAckzddHoUPCPhqtf3fwVFVq1Vc9XPAQeZ6CL0HQhRdLy6UhgM06eOR6nylHxXZ3mt1EoKWW2pnK016Z8z5mdfoeluM78vbkdb1Mzvx4+j/DHjv/m5KlrXtVtLuku8KrZWoo7jPOR5T5w/aXJHtMK56WFD+RnVa1ne+GdSS+pZWpQ+JTjg+YPoRxONe3jWKGvePPt1urhHsLcFX6q2GyPoZ0rNY6c3Kfcc3HWeZePSTiT2mpiqvXVDsQF38vKeppUqENWbjso6CWDRB5H3pA44PECR6SZ4CTAjEjBhgT2JdBRTMEpH7TieNONAwvlJ2wh0zPAwI247STDOMSMQF4gsMw24gmAhvhZd33ScGOXGMCLqruU+nMZT+JAYBT23MkDmFAS6xlEA8HvxIYTycGB9l+zJ6OueFdBvnAZnsaQbP8SrtP5rN4r6TSZlq00UOvbHUTkv7O+pfaPAtohOTa3NagfQbtw/J52pDwDNmVvhdqC0in7uFjkt0CA7T81MtFATnGQeoh01RUOPOYdxtyXxRQqaNq1wWt6lK2qVCaL4+FgfI/pNn8FaXSutPp6nVKu1Ut7v/AAcfjwZtGpaXaaraVLa7prVouMMp/n85U0XTKek6Zb6fQZjSt02726tzkk/MmeTDpZjyd/09vJ1ly4uz7/8WKxSkh2iU6VMsxYiPfNZwoHEsrQCJ6z3b08bVPFVklSwrMVySs+R/agGHjS+pdBSp0kA8sID+s+zPEVIGwdccmfGXtNYVfH+unP3bop/4qo/SXK7iNS7wsTxHJMkTUgTmQ3TkcQu+JBEBQPxso6CNAAiqJyznzMdjMCQJ4DMkdISiAODiTjMmQDAii2+kreYzDA7xVu20On8LEfTrGAwCns4ggwpRBwRAIhyCBiQKIkUCMMvcGGeeMYilGyv6MMQLGJM8JIlAtBXrDY8GCMEyD6C/Zm1APpWt6eT8VG4pXC/JlKn80E+jLVt9BT6T5M/Zy1H7L4zu7HOFvbF+PNkYMPy3T6s0urvtwO4md/qq50kBtrHyP5STF7v7QDzmER7DEkZ4MZswhA8oPdh0PGPlLCD4D9RmS0VaNEJz3hvJA46yGl2MPrhBREP7xAnw/4zuDd+Ltbr54e/rn/3In23rbhXVj0T4j9OZ8JX1f7TeXNfPNWq9T8WJ/WbL6iqpEIdOkgwug5mtAN8oLHAJ8ow9Im4OKR8zxAGgMUwfPmMElQFUAQlXvA9CXiRjtC6QIMgfjPMZ4YIgf/Z" alt="Photo of Tejas Chincholkar" style="object-fit:cover;width:128px;height:128px">
+<h1>Tejas Vilas Chincholkar</h1>
+<p>Computer Engineering student · Java developer in the making · Pune, India</p>
+<a class="btn" href="#contact">Get in touch</a>
+</header>
+
+<main>
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>I’m a second-year Computer Engineering student at Zeal College of Engineering, Pune. I enjoy understanding how software works under the hood, from Java collections and multithreading to analytics tools that turn data into decisions. I’m looking for internships where I can build real projects and learn from experienced engineers.</p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="grid">
+<div class="card">
+<h3>B.E. Computer Engineering</h3>
+<p class="meta">Zeal College of Engineering, Pune · SY (Div B) · 2025 – Present</p>
+<p>Coursework: Java Programming, Digital Marketing &amp; Social Media (DMSM), Data Structures.</p>
+</div>
+<div class="card">
+<h3>Higher Secondary (HSC)</h3>
+<p class="meta">Mount Public School · 2025</p>
+</div>
+<div class="card">
+<h3>Secondary (SSC)</h3>
+<p class="meta">Holy Family Convent School · 2023</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card sk">
+<h3>Technical</h3>
+<span>Java<em>Intermediate</em></span><div class="bar"><i style="width:70%"></i></div>
+<span>HTML &amp; CSS<em>Intermediate</em></span><div class="bar"><i style="width:65%"></i></div>
+<span>Google Analytics (GA4)<em>Basics</em></span><div class="bar"><i style="width:50%"></i></div>
+<span>Git &amp; GitHub<em>Beginner</em></span><div class="bar"><i style="width:45%"></i></div>
+</div>
+<div class="card">
+<h3>Concepts</h3>
+<div class="tags"><span class="tag">OOP</span><span class="tag">Multithreading</span><span class="tag">Java Collections</span><span class="tag">Data Structures</span><span class="tag">Web Analytics</span></div>
+<h3 style="margin-top:18px">Soft skills</h3>
+<div class="tags"><span class="tag">Teamwork</span><span class="tag">Communication</span><span class="tag">Presentation</span><span class="tag">Problem solving</span></div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Google Analytics Basics Report</h3>
+<p class="meta">DMSM Mini Project · Group project</p>
+<ul><li>Studied how GA4 tracks users, sessions and events.</li><li>Prepared a report and explained key metrics and reports.</li></ul>
+<div class="tags"><span class="tag">GA4</span><span class="tag">Analytics</span></div>
+</div>
+<div class="card">
+<h3>Java Seminar: Multithreading &amp; Collections</h3>
+<p class="meta">Academic presentation</p>
+<ul><li>Presented thread lifecycle, synchronization and the Collections framework.</li></ul>
+<div class="tags"><span class="tag">Java</span><span class="tag">Concurrency</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Information</h2>
+<div class="card">
+<p>📍 Pune, Maharashtra, India</p>
+<p>✉️ <a class="c" href="mailto:tejaschinchollkar719@gmail.com">tejaschinchollkar719@gmail.com</a></p>
+<p>💼 <a class="c" href="https://www.linkedin.com/in/tejas-chincholkar-073743399" target="_blank" rel="noopener">linkedin.com/in/tejas-chincholkar-073743399</a></p>
+<p>🐙 <a class="c" href="https://github.com/tejaschincholkar719-alt" target="_blank" rel="noopener">github.com/tejaschincholkar719-alt</a></p>
+</div>
+</section>
+</main>
+
+<footer>© 2026 Tejas Vilas Chincholkar. Built with HTML &amp; CSS.</footer>
+</body>
+</html>
